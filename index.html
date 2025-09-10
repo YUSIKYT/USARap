@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Американские рэп-исполнители</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        header {
+            background: linear-gradient(135deg, #1a1a1a 0%, #404040 100%);
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+        
+        h1 {
+            font-size: 2.8rem;
+            margin-bottom: 0.5rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.8;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        
+        .intro {
+            text-align: center;
+            margin-bottom: 3rem;
+            padding: 2rem;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+        }
+        
+        .intro p {
+            font-size: 1.1rem;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .rappers-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+        
+        .rapper-card {
+            background-color: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .rapper-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 20px rgba(0, 0, 0, 0.15);
+        }
+        
+        .rapper-image {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-bottom: 4px solid #ff5722;
+        }
+        
+        .rapper-info {
+            padding: 1.5rem;
+        }
+        
+        .rapper-name {
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+            color: #333;
+        }
+        
+        .real-name {
+            font-style: italic;
+            color: #666;
+            margin-bottom: 1rem;
+        }
+        
+        .achievements {
+            margin-top: 1rem;
+        }
+        
+        .achievements h3 {
+            font-size: 1.1rem;
+            margin-bottom: 0.5rem;
+            color: #ff5722;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 0.5rem;
+        }
+        
+        .achievements ul {
+            list-style-type: none;
+        }
+        
+        .achievements li {
+            margin-bottom: 0.5rem;
+            padding-left: 1.5rem;
+            position: relative;
+        }
+        
+        .achievements li:before {
+            content: "★";
+            position: absolute;
+            left: 0;
+            color: #ff5722;
+        }
+        
+        footer {
+            background-color: #1a1a1a;
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+            margin-top: 2rem;
+        }
+        
+        @media (max-width: 768px) {
+            .rappers-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            h1 {
+                font-size: 2.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Американские рэп-исполнители</h1>
+        <p class="subtitle">История, достижения и влияние на музыку</p>
+    </header>
+    
+    <div class="container">
+        <section class="intro">
+            <h2>Знакомство с легендами хип-хопа</h2>
+            <p>Американский рэп прошел долгий путь от уличного движения до доминирования в мировой музыкальной индустрии. На этой странице вы найдете информацию о самых влиятельных рэперах США, их достижениях и вкладе в развитие жанра.</p>
+        </section>
+        
+        <section class="rappers-grid">
+            <!-- Eminem -->
+            <div class="rapper-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Eminem_-_Concert_for_Valor%2C_Washington%2C_D.C._Nov._11%2C_2014_%281 Cropped%.jpg/800px-Eminem_-_Concert_for_Valor%2C_Washington%2C_D.C._Nov._11%2C_2014_%281 Cropped%.jpg" alt="Eminem" class="rapper-image">
+                <div class="rapper-info">
+                    <h2 class="rapper-name">Eminem</h2>
+                    <p class="real-name">Маршалл Брюс Мэтерс III</p>
+                    <p>Один из самых продаваемых музыкантов в мире, известный своим техничным стилем чтения рэпа и провокационными текстами.</p>
+                    <div class="achievements">
+                        <h3>Достижения</h3>
+                        <ul>
+                            <li>15 Grammy Awards</li>
+                            <li>Более 220 млн проданных альбомов</li>
+                            <li>Оскар за лучшую песню ("Lose Yourself")</li>
+                            <li>10 альбомов №1 в Billboard 200</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Tupac -->
+            <div class="rapper-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Tupac_Shakur_%281987%29.png/800px-Tupac_Shakur_%281987%29.png" alt="Tupac Shakur" class="rapper-image">
+                <div class="rapper-info">
+                    <h2 class="rapper-name">2Pac</h2>
+                    <p class="real-name">Тупак Амару Шакур</p>
+                    <p>Один из самых влиятельных рэп-исполнителей в истории, известный своими поэтичными текстами о социальной несправедливости.</p>
+                    <div class="achievements">
+                        <h3>Достижения</h3>
+                        <ul>
+                            <li>Более 75 млн проданных альбомов</li>
+                            <li>Индукция в Зал славы рок-н-ролла (2017)</li>
+                            <li>6 номинаций на Grammy</li>
+                            <li>5 альбомов №1 в Billboard 200</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Jay-Z -->
+            <div class="rapper-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Jay-Z_%40_Shawn_%27Jay-Z%27_Carter_Foundation_Carnival_%28crop_2%29.jpg/800px-Jay-Z_%40_Shawn_%27Jay-Z%27_Carter_Foundation_Carnival_%28crop_2%29.jpg" alt="Jay-Z" class="rapper-image">
+                <div class="rapper-info">
+                    <h2 class="rapper-name">Jay-Z</h2>
+                    <p class="real-name">Шон Кори Картер</p>
+                    <p>Рэпер, предприниматель и один из самых успешных музыкантов, основатель лейбла Roc-A-Fella Records.</p>
+                    <div class="achievements">
+                        <h3>Достижения</h3>
+                        <ul>
+                            <li>23 Grammy Awards</li>
+                            <li>Первый рэпер в Зале славы авторов песен</li>
+                            <li>14 альбомов №1 в Billboard 200</li>
+                            <li>Состояние оценивается в $1.4 млрд</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Kendrick Lamar -->
+            <div class="rapper-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Kendrick_Lamar_(28412131583)_(cropped).jpg/800px-Kendrick_Lamar_(28412131583)_(cropped).jpg" alt="Kendrick Lamar" class="rapper-image">
+                <div class="rapper-info">
+                    <h2 class="rapper-name">Kendrick Lamar</h2>
+                    <p class="real-name">Кендрик Ламар Дакворт</p>
+                    <p>Известен своим поэтичным стилем, сложной лирикой и социально сознательными темами в музыке.</p>
+                    <div class="achievements">
+                        <h3>Достижения</h3>
+                        <ul>
+                            <li>13 Grammy Awards</li>
+                            <li>Пулитцеровская премия за музыку (2018)</li>
+                            <li>4 альбома №1 в Billboard 200</li>
+                            <li>Time 100 самых влиятельных людей (2016)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Nicki Minaj -->
+            <div class="rapper-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Nicki_Minaj_-_22934590116_%28cropped%29.jpg/800px-Nicki_Minaj_-_22934590116_%28cropped%29.jpg" alt="Nicki Minaj" class="rapper-image">
+                <div class="rapper-info">
+                    <h2 class="rapper-name">Nicki Minaj</h2>
+                    <p class="real-name">Оника Таня Мараж</p>
+                    <p>Одна из самых влиятельных рэп-исполнительниц, известная своим разнообразным стилем и alter ego.</p>
+                    <div class="achievements">
+                        <h3>Достижения</h3>
+                        <ul>
+                            <li>10 Grammy nominations</li>
+                            <li>Более 100 млн проданных синглов</li>
+                            <li>Самая успешная рэп-исполнительница в Billboard Hot 100</li>
+                            <li>6 American Music Awards</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Drake -->
+            <div class="rapper-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Drake_July_2016.jpg/800px-Drake_July_2016.jpg" alt="Drake" class="rapper-image">
+                <div class="rapper-info">
+                    <h2 class="rapper-name">Drake</h2>
+                    <p class="real-name">Обри Дрейк Грэм</p>
+                    <p>Канадско-американский рэпер, певец и автор песен, один из самых коммерчески успешных артистов 2010-х.</p>
+                    <div class="achievements">
+                        <h3>Достижения</h3>
+                        <ul>
+                            <li>4 Grammy Awards</li>
+                            <li>Рекордное количество хитов в Billboard Hot 100</li>
+                            <li>10 альбомов №1 в Billboard 200</li>
+                            <li>Более 170 млн проданных записей</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+    
+    <footer>
+        <p>© 2023 Сайт о американских рэп-исполнителях</p>
+        <p>Информация собрана из общедоступных источников</p>
+    </footer>
+</body>
+</html>
